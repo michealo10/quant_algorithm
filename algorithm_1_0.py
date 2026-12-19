@@ -17,7 +17,7 @@ swing_highs = []
 
 #finding highs in them
 for i in range(1, len(swings_5)-1):#exclude 1st and last cz they don't have neighbours
-    if swings_5[i] > swings_5[i-1] and swings_5[i] > swings_5[i+1]:#if swing is greater than 
+    if swings_5[i] > swings_5[i-1] and swings_5[i] > swings_5[i+1]:#if swing is greater than its neighbours
         swing_highs.append(float(swings_5[i]))
 print(swings_5[0:50])
 print(swing_highs)
